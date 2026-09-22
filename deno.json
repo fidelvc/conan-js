@@ -1,7 +1,9 @@
 {
   "tasks": {
     "test": "deno test",
-    "check": "deno check src/*.js test/*.js",
+    "test:main": "deno test test/*.test.js",
+    "test:retos": "deno test test/retos/",
+    "check": "deno check src/*.js test/*.js test/retos/*.js retos/*.js retos/**/*.js",
     "test:watch": "deno test --watch"
   }
 }

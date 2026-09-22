@@ -186,6 +186,8 @@ Deno.test("A4: la última página puede ser corta", () => {
 
 ## 10. Recursos
 
+- **Siguiente nivel:** el ciclo completo RED → GREEN → REFACTOR está en
+  [`TDD.md`](./TDD.md), con un ejemplo paso a paso y cómo escribir un test primero.
 - Documentación oficial del test runner: <https://docs.deno.com/runtime/fundamentals/testing/>
 - Aserciones de `@std/assert`: <https://jsr.io/@std/assert>
 - En este repo: `test/*.test.js` son ejemplos reales de cada uno de los puntos de esta guía.

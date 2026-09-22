@@ -103,6 +103,33 @@ Pasos para ampliar los tests de un ejercicio:
 - Los ejercicios avanzados se testean mejor pasando fixtures pequeños
   (grafos, arrays de 2-3 personajes) además del dataset completo.
 
+## Retos por resolver (`retos/`)
+
+En la carpeta `retos/` tienes **8 ejercicios base para resolver tú mismo**,
+ordenados de menor a mayor dificultad. A diferencia de `src/` (soluciones ya
+hechas), cada archivo es un *stub* con un `TODO` y un JSDoc con el enunciado.
+
+```bash
+# Ver todos los tests en rojo (fallan: aún no están resueltos)
+deno task test:retos
+
+# Un reto concreto
+deno test test/retos/04-active-names.test.js
+
+# Reto 04 resuelto desde la solución de src/ (referencia)
+deno test src/04-quotes.js
+```
+
+**Cómo resolverlos:**
+
+1. Ábrelo en tu editor (p. ej. `retos/04-active-names.js`), lee el JSDoc y
+   reemplaza el `throw new Error(...)` por tu implementación.
+2. Ejecuta `deno task test:retos` o el test del reto hasta que pase (verde).
+3. Remata con `deno task check`.
+
+Todos los retos usan el mismo dataset (`src/data.js`) y se verifican con tests
+en `test/retos/NN-*.test.js`.
+
 ## Retos extra (ampliaciones sugeridas)
 
 - B1: búsqueda por alias con `includes`.
